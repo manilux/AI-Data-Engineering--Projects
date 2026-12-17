@@ -14,7 +14,7 @@ Currently focused on:
 
 ## 🚀 2025 Career Mission
 
-🎯 Land a high-paying **AI Data Engineer** role by **Nov 2025**
+DATA ENGINEER
 
 🔄 Mastery Path:
 - ✅ SQL Deep Dive → Aug
