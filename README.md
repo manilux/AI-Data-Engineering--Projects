@@ -28,12 +28,12 @@ Currently focused on:
 
 | Date Range       | Focus Area             | Tools                     | Status         |
 |------------------|------------------------|---------------------------|----------------|
-| Aug 5 – Aug 20   | SQL Mastery            | MySQL, Postgres, SSMS     | 🔄 In Progress |
-| Aug 21 – Aug 31  | Python for PySpark     | Python, Pandas, Spark     | 🔄 In Progress |
-| Sep 1 – Sep 20   | PySpark + Databricks   | PySpark, Delta Lake       | 🔄 In Progress |
-| Sep 21 – Oct 10  | Snowflake Fundamentals | Snowflake, dbt, Streams   | 🔄 In Progress |
-| Oct 11 – Oct 20  | Project + Cert Prep    | DP-203, Projects          | 🔄 In Progress |
-| Oct 21 – Oct 31  | Portfolio + Job Prep   | GitHub, Resume, LinkedIn  | 🔄 In Progress |
+| Aug 5 – Aug 20   | SQL Mastery            | MySQL, Postgres, SSMS     | 🔄 completed |
+| Aug 21 – Aug 31  | Python for PySpark     | Python, Pandas, Spark     | 🔄 completed |
+| Sep 1 – Sep 20   | PySpark + Databricks   | PySpark, Delta Lake       | 🔄 completed |
+| Sep 21 – Oct 10  | Snowflake Fundamentals | Snowflake, dbt, Streams   | 🔄 completed |
+| Oct 11 – Oct 20  | Project + Cert Prep    | DP-203, Projects          | 🔄 completed |
+| Oct 21 – Oct 31  | Portfolio + Job Prep   | GitHub, Resume, LinkedIn  | 🔄 completed |
 
 ---
 
